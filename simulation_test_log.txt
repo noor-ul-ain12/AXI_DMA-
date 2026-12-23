@@ -1,0 +1,1 @@
+Icarus Verilog (iverilog) is not installed in the file-generation environment. Run ./run_sim.sh locally to compile and verify.
